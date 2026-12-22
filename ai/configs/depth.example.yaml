@@ -1,0 +1,16 @@
+
+# MiDaS Small ONNX relative depth configuration
+
+model_path: ../models/midas-small.onnx
+
+input_width: 256
+input_height: 256
+
+input_name: "0"
+output_index: 0
+
+# Confirm near/far orientation experimentally before relying on it.
+higher_values_are_nearer: true
+
+providers:
+  - CPUExecutionProvider

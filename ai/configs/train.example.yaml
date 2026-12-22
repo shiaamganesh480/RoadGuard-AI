@@ -1,0 +1,19 @@
+
+model: yolo11n.pt
+
+data: ../../data/processed/road-hazards/data.yaml
+
+project: ../../runs/road-hazard
+name: yolo11n-baseline
+
+epochs: 100
+imgsz: 640
+batch: 4
+
+seed: 2026
+device: 0
+workers: 2
+
+patience: 20
+cache: false
+plots: true

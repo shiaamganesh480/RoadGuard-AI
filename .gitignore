@@ -1,0 +1,34 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+data/**
+!data/.gitkeep
+*.onnx
+*.pt
+*.pth
+*.tflite
+*.engine
+android/.gradle/
+android/**/build/
+android/local.properties
+*.iml
+.idea/
+# Generated training and prediction results
+runs/
+outputs/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Frontend build files
+frontend/dist/
+
+# Logs
+*.log

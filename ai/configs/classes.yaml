@@ -1,0 +1,12 @@
+# Explicit source-label mapping is required for each dataset adapter.
+# Dataset classes are not assumed to share labels across sources.
+classes:
+  - pothole
+  - longitudinal_crack
+  - transverse_crack
+  - alligator_crack
+  - road_surface_damage
+  - road_debris
+  - waterlogging
+
+source_mappings: {}

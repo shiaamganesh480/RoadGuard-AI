@@ -1,0 +1,26 @@
+# Example source adapter for a COCO instance-segmentation/detection JSON file.
+# Replace paths and mappings after reviewing the source dataset's license and labels.
+source_root: ../../data/source
+annotation_file: ../../data/source/annotations/instances.json
+output_root: ../../data/processed/road-hazards
+seed: 2026
+split_ratios:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+image_group_key: sequence_id # COCO video_id is used when this field is absent.
+classes:
+  - pothole
+  - longitudinal_crack
+  - transverse_crack
+  - alligator_crack
+  - road_surface_damage
+  - road_debris
+  - waterlogging
+source_mappings:
+  # Map source category names to the canonical classes above.
+  # "Road damage" labels must be examined before mapping to a specific subtype.
+  "Pothole": pothole
+  "Longitudinal Crack": longitudinal_crack
+  "Transverse Crack": transverse_crack
+  "Alligator Crack": alligator_crack

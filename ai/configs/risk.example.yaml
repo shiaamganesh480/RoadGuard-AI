@@ -1,0 +1,19 @@
+# Prototype heuristic. Tune only on training/validation data, not the test set.
+weights:
+  class_prior: 0.30
+  confidence: 0.20
+  box_area: 0.15
+  road_center: 0.15
+  relative_nearness: 0.10
+  repeated_observations: 0.10
+thresholds:
+  medium: 0.34
+  high: 0.67
+class_priors:
+  pothole: 0.80
+  longitudinal_crack: 0.45
+  transverse_crack: 0.50
+  alligator_crack: 0.65
+  road_surface_damage: 0.60
+  road_debris: 0.80
+  waterlogging: 0.75
